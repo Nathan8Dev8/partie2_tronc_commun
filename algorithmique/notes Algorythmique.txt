@@ -1,0 +1,22 @@
+Lundi 2 Decembre 2024
+
+Cours d'ALGORYTHMIQUE:
+
+la codification sequentielle: elle consiste à affecter les numero consecutif aux elements à codifier.
+
+
+...
+
+
+la codification technologique
+
+ASCII : American Standard Code Information Interchange
+code BCD
+
+
+REMARQUE: la différence principale entre le code binaire et le code gray est le fait que le codage de gray de deux nombres consécutifs ne diffère que d'une position.
+ex: 5 est codé par 0111 en gray, et 6 est codé par 0101
+
+
+code à Bare
+France - 3

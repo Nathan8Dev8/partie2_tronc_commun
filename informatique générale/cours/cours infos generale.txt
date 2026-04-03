@@ -1,0 +1,33 @@
+la mémoire est volatile quand elle perd les données à la coupure de lumière
+
+La pile semos sur le laptop sert à conserver l'heure systeme et la date systeme elle alimente aussi le bios	
+
+definition
+
+ SYSTEME D'EXPLOITATION:
+ ensemble de programme permettant de gérer au mieux les ressources matériels et logiciels d'un ordinateur.
+ 
+ PILOTE: Ensemble de programmes permettant d'améliorer les performances des périphériques. 
+ 
+ objectifs du SE: 
+ premièrement, permettre à l'utilisateur d'effectuer, de manière simple, des
+opérations dont l'exécution est prise en charge par le système et, deuxièmement, gérer de façon optimale le
+partage des ressources matérielles et logicielles de l'ordinateur entre plusieurs tâches ou plusieurs utilisateurs.
+
+les fonctions du SE:
+ Gestion de processus
+ Gestion de la mémoire
+ Gestion des fichiers
+ Gestion des périphériques
+ Gestion des droits d’accès
+ Gestion des comptes utilisateurs
+
+le role du SE:
+ le rôle du système d’exploitation en tant que machine étendue (ou « machine virtuelle »)
+ Le rôle du système d’exploitation en tant que gestionnaire de ressources
+
+
+Chap 2 systeme de numération
+
+
+
